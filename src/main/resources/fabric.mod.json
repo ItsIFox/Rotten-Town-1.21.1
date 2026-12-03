@@ -3,13 +3,13 @@
 	"id": "rotten_town",
 	"version": "${version}",
 	"name": "Rotten Town",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "This is a mod!",
 	"authors": [
 		"Ayfery"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://https://github.com/ItsIFox/Rotten-Town-1.21.1"
 	},
 	"license": "ARR",
 	"icon": "assets/rotten_town/icon.png",
