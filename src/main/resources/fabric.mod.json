@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "rotten_town",
+	"version": "${version}",
+	"name": "Rotten Town",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Ayfery"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "ARR",
+	"icon": "assets/rotten_town/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.ayfery.rotten_town.RottenTown"
+		],
+		"fabric-datagen": [
+			"net.ayfery.rotten_town.RottenTownDataGenerator"
+		],
+		"client": [
+			"net.ayfery.rotten_town.RottenTownClient"
+		]
+	},
+	"mixins": [
+		"rotten_town.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
