@@ -1,5 +1,7 @@
 package net.ayfery.rotten_town;
 
+import net.ayfery.rotten_town.item.RottenItemsGroup;
+import net.ayfery.rotten_town.item.RottenItems;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.util.Identifier;
@@ -17,6 +19,8 @@ public class 	RottenTown implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+		RottenItemsGroup.registerItemsGroup();
+		RottenItems.registerModItems();
 		// This code runs as soon as Minecraft is in a mod-load-ready state.
 		// However, some things (like resources) may still be uninitialized.
 		// Proceed with mild caution.

@@ -1,0 +1,26 @@
+package net.ayfery.rotten_town.item;
+
+import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
+import net.ayfery.rotten_town.RottenTown;
+import net.minecraft.item.ItemGroup;
+import net.minecraft.item.ItemStack;
+import net.minecraft.registry.Registries;
+import net.minecraft.registry.Registry;
+import net.minecraft.text.Text;
+import net.minecraft.util.Identifier;
+
+public class RottenItemsGroup {
+    public static final ItemGroup ROTTEN_TOWN_ITEMS_GROUP = Registry.register(Registries.ITEM_GROUP,
+            Identifier.of(RottenTown.MOD_ID, "rotten_town_items"),
+            FabricItemGroup.builder().icon(() -> new ItemStack(RottenItems.CLOTH))
+                    .displayName(Text.translatable("itemgroup.rotten_town_items_group"))
+                    .entries((displayContext, entries) -> {
+                        entries.add(RottenItems.CLOTH);
+                        entries.add(RottenItems.STEEL_INGOT);
+
+                    }).build());
+
+    public static void registerItemsGroup() {
+        RottenTown.LOGGER.info("Registering items group for " + RottenTown.MOD_ID);
+    }
+}
