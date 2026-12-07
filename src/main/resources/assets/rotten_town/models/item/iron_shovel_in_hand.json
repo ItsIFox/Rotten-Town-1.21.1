@@ -1,0 +1,6 @@
+{
+  "parent": "rotten_town:item/handheld_in_hand",
+  "textures": {
+    "layer0": "rotten_town:item/iron_shovel_in_hand"
+  }
+}

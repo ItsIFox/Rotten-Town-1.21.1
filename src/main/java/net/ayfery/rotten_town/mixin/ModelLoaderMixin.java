@@ -17,6 +17,8 @@ public abstract class ModelLoaderMixin {
 
     @Inject(method = "<init>", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/render/model/ModelLoader;loadItemModel(Lnet/minecraft/client/util/ModelIdentifier;)V", ordinal = 1))
     private void onInit(CallbackInfo ci) {
+        this.loadItemModel(ModelIdentifier.ofInventoryVariant(Identifier.of(RottenTown.MOD_ID, "iron_shovel_in_hand")));
+
         this.loadItemModel(ModelIdentifier.ofInventoryVariant(Identifier.of(RottenTown.MOD_ID, "steel_shovel_in_hand")));
         this.loadItemModel(ModelIdentifier.ofInventoryVariant(Identifier.of(RottenTown.MOD_ID, "steel_pickaxe_in_hand")));
     }

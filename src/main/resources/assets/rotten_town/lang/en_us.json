@@ -1,6 +1,10 @@
 {
   "itemgroup.rotten_town_items_group": "Rotten Town",
   "item.rotten_town.cloth": "Cloth",
+  "item.rotten_town.iron_shovel": "Iron Shovel",
+  "item.rotten_town.iron_pickaxe": "Iron Pickaxe",
+  "item.rotten_town.iron_axe": "Iron Axe",
+  "item.rotten_town.iron_hoe": "Iron Hoe",
   "item.rotten_town.steel_shovel": "Steel Shovel",
   "item.rotten_town.steel_pickaxe": "Steel Pickaxe",
   "item.rotten_town.steel_axe": "Steel Axe",
