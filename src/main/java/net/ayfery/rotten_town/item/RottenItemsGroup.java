@@ -16,6 +16,11 @@ public class RottenItemsGroup {
                     .displayName(Text.translatable("itemgroup.rotten_town_items_group"))
                     .entries((displayContext, entries) -> {
                         entries.add(RottenItems.CLOTH);
+
+                        entries.add(RottenItems.STEEL_SHOVEL);
+                        entries.add(RottenItems.STEEL_PICKAXE);
+                        entries.add(RottenItems.STEEL_AXE);
+                        entries.add(RottenItems.STEEL_HOE);
                         entries.add(RottenItems.STEEL_INGOT);
 
                     }).build());
