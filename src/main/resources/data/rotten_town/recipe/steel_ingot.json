@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "rotten_town:crude_steel"
+    },
+    {
+      "item": "rotten_town:crude_steel"
+    },
+    {
+      "item": "rotten_town:crude_steel"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "rotten_town:steel_ingot"
+  }
+}

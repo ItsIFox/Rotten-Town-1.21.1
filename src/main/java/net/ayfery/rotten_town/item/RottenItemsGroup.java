@@ -17,10 +17,16 @@ public class RottenItemsGroup {
                     .entries((displayContext, entries) -> {
                         entries.add(RottenItems.CLOTH);
 
+                        entries.add(RottenItems.IRON_SHOVEL);
+                        entries.add(RottenItems.IRON_PICKAXE);
+                        entries.add(RottenItems.IRON_AXE);
+                        entries.add(RottenItems.IRON_HOE);
+
                         entries.add(RottenItems.STEEL_SHOVEL);
                         entries.add(RottenItems.STEEL_PICKAXE);
                         entries.add(RottenItems.STEEL_AXE);
                         entries.add(RottenItems.STEEL_HOE);
+                        entries.add(RottenItems.CRUDE_STEEL);
                         entries.add(RottenItems.STEEL_INGOT);
 
                     }).build());

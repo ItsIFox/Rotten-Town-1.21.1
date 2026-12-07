@@ -12,7 +12,7 @@ import java.util.function.Supplier;
 
 public enum RottenToolMaterials implements ToolMaterial {
     STEEL(BlockTags.INCORRECT_FOR_IRON_TOOL,
-            -1, 6.0F, 3.0F, 10,
+            0, 6.0F, 3.0F, 10,
             () -> Ingredient.ofItems(RottenItems.STEEL_INGOT)),
 
     IRON(BlockTags.INCORRECT_FOR_DIAMOND_TOOL,

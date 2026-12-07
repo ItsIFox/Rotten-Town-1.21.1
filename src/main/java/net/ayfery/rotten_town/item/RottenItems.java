@@ -12,6 +12,19 @@ public class RottenItems {
 
     public static final Item CLOTH = registerItems("cloth", new Item(new Item.Settings()));
 
+    public static final Item IRON_SHOVEL = registerItems("iron_shovel",
+            new ShovelItem(RottenToolMaterials.IRON, new Item.Settings()
+                    .attributeModifiers(ShovelItem.createAttributeModifiers(RottenToolMaterials.IRON, 3.0F,-3.0F))));
+    public static final Item IRON_PICKAXE = registerItems("iron_pickaxe",
+            new PickaxeItem(RottenToolMaterials.IRON, new Item.Settings()
+                    .attributeModifiers(PickaxeItem.createAttributeModifiers(RottenToolMaterials.IRON, 2.0F,-2.8f))));
+    public static final Item IRON_AXE = registerItems("iron_axe",
+            new AxeItem(RottenToolMaterials.IRON, new Item.Settings()
+                    .attributeModifiers(AxeItem.createAttributeModifiers(RottenToolMaterials.IRON, 4.0F,-3.2F))));
+    public static final Item IRON_HOE = registerItems("iron_hoe",
+            new HoeItem(RottenToolMaterials.IRON, new Item.Settings()
+                    .attributeModifiers(HoeItem.createAttributeModifiers(RottenToolMaterials.IRON, 2.0F,-2.5F))));
+
     public static final Item STEEL_SHOVEL = registerItems("steel_shovel",
             new ShovelItem(RottenToolMaterials.STEEL, new Item.Settings()
                     .attributeModifiers(ShovelItem.createAttributeModifiers(RottenToolMaterials.STEEL, 3.0F,-3.0F))
@@ -28,6 +41,8 @@ public class RottenItems {
             new HoeItem(RottenToolMaterials.STEEL, new Item.Settings()
                     .attributeModifiers(HoeItem.createAttributeModifiers(RottenToolMaterials.STEEL, 2.0F,-2.5F))
                     .component(DataComponentTypes.UNBREAKABLE, new UnbreakableComponent(true))));
+
+    public static final Item CRUDE_STEEL = registerItems("crude_steel", new Item(new Item.Settings()));
     public static final Item STEEL_INGOT = registerItems("steel_ingot", new Item(new Item.Settings()));
 
     private static Item registerItems(String name, Item item) {

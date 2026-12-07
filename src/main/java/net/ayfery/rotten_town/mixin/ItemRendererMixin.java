@@ -32,6 +32,10 @@ public abstract class ItemRendererMixin {
             argsOnly = true
     )
     public BakedModel renderItem(BakedModel bakedModel, @Local(argsOnly = true) ItemStack stack, @Local(argsOnly = true) ModelTransformationMode renderMode) {
+        if (stack.getItem() == RottenItems.IRON_SHOVEL && (renderMode == ModelTransformationMode.GUI || renderMode == ModelTransformationMode.GROUND || renderMode == ModelTransformationMode.FIXED)) {
+            return getModels().getModelManager().getModel(ModelIdentifier.ofInventoryVariant(Identifier.of(RottenTown.MOD_ID, "iron_shovel")));
+        }
+
         if (stack.getItem() == RottenItems.STEEL_SHOVEL && (renderMode == ModelTransformationMode.GUI || renderMode == ModelTransformationMode.GROUND || renderMode == ModelTransformationMode.FIXED)) {
             return getModels().getModelManager().getModel(ModelIdentifier.ofInventoryVariant(Identifier.of(RottenTown.MOD_ID, "steel_shovel")));
         }
@@ -48,6 +52,10 @@ public abstract class ItemRendererMixin {
             ordinal = 1
     )
     public BakedModel getHeldItemModelMixin(BakedModel bakedModel, @Local(argsOnly = true) ItemStack stack) {
+        if (stack.getItem() == RottenItems.IRON_SHOVEL) {
+            return this.models.getModelManager().getModel(ModelIdentifier.ofInventoryVariant(Identifier.of(RottenTown.MOD_ID, "iron_shovel_in_hand")));
+        }
+
         if (stack.getItem() == RottenItems.STEEL_SHOVEL) {
             return this.models.getModelManager().getModel(ModelIdentifier.ofInventoryVariant(Identifier.of(RottenTown.MOD_ID, "steel_shovel_in_hand")));
         }

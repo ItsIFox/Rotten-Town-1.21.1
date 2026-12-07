@@ -3,9 +3,6 @@
   "category": "equipment",
   "ingredients": [
     {
-      "tag": "minecraft:planks"
-    },
-    {
       "item": "minecraft:stick"
     }
   ],
