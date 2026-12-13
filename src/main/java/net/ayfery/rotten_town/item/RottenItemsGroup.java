@@ -21,6 +21,7 @@ public class RottenItemsGroup {
                         entries.add(RottenItems.IRON_PICKAXE);
                         entries.add(RottenItems.IRON_AXE);
                         entries.add(RottenItems.IRON_HOE);
+                        entries.add(RottenItems.MACHETE);
 
                         entries.add(RottenItems.STEEL_SHOVEL);
                         entries.add(RottenItems.STEEL_PICKAXE);

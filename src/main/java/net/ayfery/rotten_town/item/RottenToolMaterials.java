@@ -16,7 +16,7 @@ public enum RottenToolMaterials implements ToolMaterial {
             () -> Ingredient.ofItems(RottenItems.STEEL_INGOT)),
 
     IRON(BlockTags.INCORRECT_FOR_DIAMOND_TOOL,
-            2048, 8.0F, 5.0F, 14,
+            1024, 8.0F, 5.0F, 14    ,
             () -> Ingredient.ofItems(Items.IRON_INGOT));
 
     private final TagKey<Block> inverseTag;
