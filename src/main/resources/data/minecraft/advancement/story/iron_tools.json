@@ -5,10 +5,20 @@
       "conditions": {
         "items": [
           {
-            "tag": "rotten_town:iron_pickaxes"
+            "items": "minecraft:iron_pickaxe"
           }
         ]
       },
+      "trigger": "minecraft:inventory_changed"
+    },
+      "has_iron_pickaxe": {
+        "conditions": {
+          "items": [
+            {
+              "items": "rotten_town:iron_pickaxe"
+            }
+          ]
+        },
       "trigger": "minecraft:inventory_changed"
     }
   },
@@ -24,10 +34,9 @@
       "translate": "advancements.story.iron_tools.title"
     }
   },
-  "requirements": [
-    [
-      "iron_pickaxe"
-    ]
-  ],
+  "requirements": [[
+    "iron_pickaxe",
+    "has_iron_pickaxe"
+  ]],
   "sends_telemetry_event": true
 }
