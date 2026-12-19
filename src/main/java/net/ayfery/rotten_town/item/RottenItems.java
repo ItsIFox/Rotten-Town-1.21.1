@@ -1,6 +1,7 @@
 package net.ayfery.rotten_town.item;
 
 import net.ayfery.rotten_town.RottenTown;
+import net.ayfery.rotten_town.entity.RottenEntites;
 import net.minecraft.component.DataComponentTypes;
 import net.minecraft.component.type.UnbreakableComponent;
 import net.minecraft.item.*;
@@ -20,7 +21,7 @@ public class RottenItems {
                     .attributeModifiers(PickaxeItem.createAttributeModifiers(RottenToolMaterials.IRON, 1.0F,-2.8f))));
     public static final Item IRON_AXE = registerItems("iron_axe",
             new AxeItem(RottenToolMaterials.IRON, new Item.Settings()
-                    .attributeModifiers(AxeItem.createAttributeModifiers(RottenToolMaterials.IRON, 4.0F,-3.2F))));
+                    .attributeModifiers(AxeItem.createAttributeModifiers(RottenToolMaterials.IRON, 3.0F,-3.2F))));
     public static final Item IRON_HOE = registerItems("iron_hoe",
             new HoeItem(RottenToolMaterials.IRON, new Item.Settings()
                     .attributeModifiers(HoeItem.createAttributeModifiers(RottenToolMaterials.IRON, 1.0F,-2.4F))));
@@ -40,15 +41,20 @@ public class RottenItems {
                     .component(DataComponentTypes.UNBREAKABLE, new UnbreakableComponent(true))));
     public static final Item STEEL_AXE = registerItems("steel_axe",
             new AxeItem(RottenToolMaterials.STEEL, new Item.Settings()
-                    .attributeModifiers(AxeItem.createAttributeModifiers(RottenToolMaterials.STEEL, 4.0F,-3.2F))
+                    .attributeModifiers(AxeItem.createAttributeModifiers(RottenToolMaterials.STEEL, 3.0F,-3.2F))
                     .component(DataComponentTypes.UNBREAKABLE, new UnbreakableComponent(true))));
     public static final Item STEEL_HOE = registerItems("steel_hoe",
             new HoeItem(RottenToolMaterials.STEEL, new Item.Settings()
                     .attributeModifiers(HoeItem.createAttributeModifiers(RottenToolMaterials.STEEL, 1.0F,-2.4F))
                     .component(DataComponentTypes.UNBREAKABLE, new UnbreakableComponent(true))));
 
-    public static final Item CRUDE_STEEL = registerItems("crude_steel", new Item(new Item.Settings()));
-    public static final Item STEEL_INGOT = registerItems("steel_ingot", new Item(new Item.Settings()));
+    public static final Item CRUDE_STEEL = registerItems("crude_steel",
+            new Item(new Item.Settings()));
+    public static final Item STEEL_INGOT = registerItems("steel_ingot",
+            new Item(new Item.Settings()));
+
+    public static final Item STARVED_SPAWN_EGG = registerItems("starved_spawn_egg",
+            new SpawnEggItem(RottenEntites.STARVED, 0x817171,0xCCCCCC, new Item.Settings()));
 
     private static Item registerItems(String name, Item item) {
         return Registry.register(Registries.ITEM, Identifier.of(RottenTown.MOD_ID, name), item);

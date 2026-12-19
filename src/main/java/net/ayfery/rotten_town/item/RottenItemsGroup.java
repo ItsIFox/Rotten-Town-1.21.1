@@ -30,6 +30,8 @@ public class RottenItemsGroup {
                         entries.add(RottenItems.CRUDE_STEEL);
                         entries.add(RottenItems.STEEL_INGOT);
 
+                        entries.add(RottenItems.STARVED_SPAWN_EGG);
+
                     }).build());
 
     public static void registerItemsGroup() {

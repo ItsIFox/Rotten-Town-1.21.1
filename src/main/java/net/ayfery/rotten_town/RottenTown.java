@@ -1,9 +1,13 @@
 package net.ayfery.rotten_town;
 
+import net.ayfery.rotten_town.entity.RottenEntites;
+import net.ayfery.rotten_town.entity.custom.StarvedEntity;
 import net.ayfery.rotten_town.item.RottenItemsGroup;
 import net.ayfery.rotten_town.item.RottenItems;
+import net.ayfery.rotten_town.world.gen.RottenWorldGeneration;
 import net.fabricmc.api.ModInitializer;
 
+import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
 import net.minecraft.util.Identifier;
 
 import org.slf4j.Logger;
@@ -21,6 +25,10 @@ public class 	RottenTown implements ModInitializer {
 	public void onInitialize() {
 		RottenItemsGroup.registerItemsGroup();
 		RottenItems.registerModItems();
+		RottenEntites.registerModEntities();
+		RottenWorldGeneration.generateRottenWorldGen();
+
+		FabricDefaultAttributeRegistry.register(RottenEntites.STARVED, StarvedEntity.createAttributes());
 		// This code runs as soon as Minecraft is in a mod-load-ready state.
 		// However, some things (like resources) may still be uninitialized.
 		// Proceed with mild caution.
