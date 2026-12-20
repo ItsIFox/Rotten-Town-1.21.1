@@ -1,5 +1,6 @@
 package net.ayfery.rotten_town.item;
 
+import net.ayfery.rotten_town.block.RottenBlocks;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
 import net.ayfery.rotten_town.RottenTown;
 import net.minecraft.item.ItemGroup;
@@ -16,6 +17,7 @@ public class RottenItemsGroup {
                     .displayName(Text.translatable("itemgroup.rotten_town_items_group"))
                     .entries((displayContext, entries) -> {
                         entries.add(RottenItems.CLOTH);
+                        entries.add(RottenItems.KNEECAPPER);
 
                         entries.add(RottenItems.IRON_SHOVEL);
                         entries.add(RottenItems.IRON_PICKAXE);
@@ -23,12 +25,13 @@ public class RottenItemsGroup {
                         entries.add(RottenItems.IRON_HOE);
                         entries.add(RottenItems.MACHETE);
 
+                        entries.add(RottenItems.CRUDE_STEEL);
+                        entries.add(RottenItems.STEEL_INGOT);
+                        entries.add(RottenBlocks.STEEL_BLOCK);
                         entries.add(RottenItems.STEEL_SHOVEL);
                         entries.add(RottenItems.STEEL_PICKAXE);
                         entries.add(RottenItems.STEEL_AXE);
                         entries.add(RottenItems.STEEL_HOE);
-                        entries.add(RottenItems.CRUDE_STEEL);
-                        entries.add(RottenItems.STEEL_INGOT);
 
                         entries.add(RottenItems.STARVED_SPAWN_EGG);
 

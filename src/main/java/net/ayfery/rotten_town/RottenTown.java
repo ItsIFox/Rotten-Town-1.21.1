@@ -1,5 +1,6 @@
 package net.ayfery.rotten_town;
 
+import net.ayfery.rotten_town.block.RottenBlocks;
 import net.ayfery.rotten_town.entity.RottenEntites;
 import net.ayfery.rotten_town.entity.custom.StarvedEntity;
 import net.ayfery.rotten_town.item.RottenItemsGroup;
@@ -25,6 +26,7 @@ public class 	RottenTown implements ModInitializer {
 	public void onInitialize() {
 		RottenItemsGroup.registerItemsGroup();
 		RottenItems.registerModItems();
+		RottenBlocks.registerRottenBlocks();
 		RottenEntites.registerModEntities();
 		RottenWorldGeneration.generateRottenWorldGen();
 

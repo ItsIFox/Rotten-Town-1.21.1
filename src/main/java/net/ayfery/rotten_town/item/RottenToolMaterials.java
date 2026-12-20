@@ -6,11 +6,15 @@ import net.minecraft.item.Items;
 import net.minecraft.item.ToolMaterial;
 import net.minecraft.recipe.Ingredient;
 import net.minecraft.registry.tag.BlockTags;
+import net.minecraft.registry.tag.ItemTags;
 import net.minecraft.registry.tag.TagKey;
 
 import java.util.function.Supplier;
 
 public enum RottenToolMaterials implements ToolMaterial {
+    WOOD(BlockTags.INCORRECT_FOR_WOODEN_TOOL,
+            512, 2.0F, 1.0F, 15,
+            () -> Ingredient.fromTag(ItemTags.PLANKS)),
     STEEL(BlockTags.INCORRECT_FOR_IRON_TOOL,
             0, 6.0F, 3.0F, 10,
             () -> Ingredient.ofItems(RottenItems.STEEL_INGOT)),

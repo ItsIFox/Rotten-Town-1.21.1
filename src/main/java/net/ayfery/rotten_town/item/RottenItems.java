@@ -2,6 +2,7 @@ package net.ayfery.rotten_town.item;
 
 import net.ayfery.rotten_town.RottenTown;
 import net.ayfery.rotten_town.entity.RottenEntites;
+import net.ayfery.rotten_town.item.custom.BatItem;
 import net.minecraft.component.DataComponentTypes;
 import net.minecraft.component.type.UnbreakableComponent;
 import net.minecraft.item.*;
@@ -11,7 +12,11 @@ import net.minecraft.util.Identifier;
 
 public class RottenItems {
 
-    public static final Item CLOTH = registerItems("cloth", new Item(new Item.Settings()));
+    public static final Item CLOTH = registerItems("cloth",
+            new Item(new Item.Settings()));
+    public static final Item KNEECAPPER = registerItems("kneecapper",
+            new BatItem(RottenToolMaterials.WOOD, new Item.Settings()
+                    .attributeModifiers(BatItem.createAttributeModifiers(RottenToolMaterials.WOOD, 5,-2.4F))));
 
     public static final Item IRON_SHOVEL = registerItems("iron_shovel",
             new ShovelItem(RottenToolMaterials.IRON, new Item.Settings()
@@ -29,8 +34,10 @@ public class RottenItems {
             new SwordItem(RottenToolMaterials.IRON, new Item.Settings()
                     .attributeModifiers(HoeItem.createAttributeModifiers(RottenToolMaterials.IRON, 2.0F,-2.4F))));
 
-
-
+    public static final Item CRUDE_STEEL = registerItems("crude_steel",
+            new Item(new Item.Settings()));
+    public static final Item STEEL_INGOT = registerItems("steel_ingot",
+            new Item(new Item.Settings()));
     public static final Item STEEL_SHOVEL = registerItems("steel_shovel",
             new ShovelItem(RottenToolMaterials.STEEL, new Item.Settings()
                     .attributeModifiers(ShovelItem.createAttributeModifiers(RottenToolMaterials.STEEL, 2.0F,-3.0F))
@@ -48,19 +55,15 @@ public class RottenItems {
                     .attributeModifiers(HoeItem.createAttributeModifiers(RottenToolMaterials.STEEL, 1.0F,-2.4F))
                     .component(DataComponentTypes.UNBREAKABLE, new UnbreakableComponent(true))));
 
-    public static final Item CRUDE_STEEL = registerItems("crude_steel",
-            new Item(new Item.Settings()));
-    public static final Item STEEL_INGOT = registerItems("steel_ingot",
-            new Item(new Item.Settings()));
-
     public static final Item STARVED_SPAWN_EGG = registerItems("starved_spawn_egg",
             new SpawnEggItem(RottenEntites.STARVED, 0x817171,0xCCCCCC, new Item.Settings()));
+
 
     private static Item registerItems(String name, Item item) {
         return Registry.register(Registries.ITEM, Identifier.of(RottenTown.MOD_ID, name), item);
     }
 
     public static void registerModItems(){
-        RottenTown.LOGGER.info("Registering Mod Itmes for " + RottenTown.MOD_ID);
+        RottenTown.LOGGER.info("Registering Mod Items for " + RottenTown.MOD_ID);
     }
 }
