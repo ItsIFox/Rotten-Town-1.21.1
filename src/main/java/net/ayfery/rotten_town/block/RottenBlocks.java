@@ -13,6 +13,12 @@ import net.minecraft.util.Identifier;
 
 public class RottenBlocks {
 
+    public static final Block STEEL_BRICKS = registerBlock("steel_bricks",
+            new Block(AbstractBlock.Settings.create().strength(4f)
+                    .mapColor(MapColor.BLACK)
+                    .requiresTool()
+                    .strength(50.0F, 1200.0F)
+                    .sounds(BlockSoundGroup.METAL)));
     public static final Block STEEL_BLOCK = registerBlock("steel_block",
             new Block(AbstractBlock.Settings.create().strength(4f)
                     .mapColor(MapColor.BLACK)

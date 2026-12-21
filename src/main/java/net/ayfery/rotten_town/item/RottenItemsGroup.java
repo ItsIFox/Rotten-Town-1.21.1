@@ -27,6 +27,7 @@ public class RottenItemsGroup {
 
                         entries.add(RottenItems.CRUDE_STEEL);
                         entries.add(RottenItems.STEEL_INGOT);
+                        entries.add(RottenBlocks.STEEL_BRICKS);
                         entries.add(RottenBlocks.STEEL_BLOCK);
                         entries.add(RottenItems.STEEL_SHOVEL);
                         entries.add(RottenItems.STEEL_PICKAXE);

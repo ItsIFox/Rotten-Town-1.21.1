@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "rotten_town:steel_bricks"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "rotten_town:steel_ingot"
+  }
+}
