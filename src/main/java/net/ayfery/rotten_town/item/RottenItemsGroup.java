@@ -13,10 +13,9 @@ import net.minecraft.util.Identifier;
 public class RottenItemsGroup {
     public static final ItemGroup ROTTEN_TOWN_ITEMS_GROUP = Registry.register(Registries.ITEM_GROUP,
             Identifier.of(RottenTown.MOD_ID, "rotten_town_items"),
-            FabricItemGroup.builder().icon(() -> new ItemStack(RottenItems.CLOTH))
+            FabricItemGroup.builder().icon(() -> new ItemStack(RottenItems.KNEECAPPER))
                     .displayName(Text.translatable("itemgroup.rotten_town_items_group"))
                     .entries((displayContext, entries) -> {
-                        entries.add(RottenItems.CLOTH);
                         entries.add(RottenItems.KNEECAPPER);
 
                         entries.add(RottenItems.IRON_SHOVEL);
@@ -24,6 +23,8 @@ public class RottenItemsGroup {
                         entries.add(RottenItems.IRON_AXE);
                         entries.add(RottenItems.IRON_HOE);
                         entries.add(RottenItems.MACHETE);
+
+                        entries.add(RottenBlocks.GOLD_BRICKS);
 
                         entries.add(RottenItems.CRUDE_STEEL);
                         entries.add(RottenItems.STEEL_INGOT);

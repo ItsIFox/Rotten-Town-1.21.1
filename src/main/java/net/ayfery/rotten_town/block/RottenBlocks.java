@@ -4,6 +4,7 @@ import net.ayfery.rotten_town.RottenTown;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
 import net.minecraft.block.MapColor;
+import net.minecraft.block.enums.NoteBlockInstrument;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
 import net.minecraft.registry.Registries;
@@ -12,6 +13,12 @@ import net.minecraft.sound.BlockSoundGroup;
 import net.minecraft.util.Identifier;
 
 public class RottenBlocks {
+    public static final Block STEEL_BLOCK = registerBlock("steel_block",
+            new Block(AbstractBlock.Settings.create().strength(4f)
+                    .mapColor(MapColor.BLACK)
+                    .requiresTool()
+                    .strength(50.0F, 1200.0F)
+                    .sounds(BlockSoundGroup.METAL)));
 
     public static final Block STEEL_BRICKS = registerBlock("steel_bricks",
             new Block(AbstractBlock.Settings.create().strength(4f)
@@ -19,11 +26,12 @@ public class RottenBlocks {
                     .requiresTool()
                     .strength(50.0F, 1200.0F)
                     .sounds(BlockSoundGroup.METAL)));
-    public static final Block STEEL_BLOCK = registerBlock("steel_block",
-            new Block(AbstractBlock.Settings.create().strength(4f)
-                    .mapColor(MapColor.BLACK)
+    public static final Block GOLD_BRICKS = registerBlock("gold_bricks",
+            new Block(AbstractBlock.Settings.create()
+                    .mapColor(MapColor.GOLD)
+                    .instrument(NoteBlockInstrument.BELL)
                     .requiresTool()
-                    .strength(50.0F, 1200.0F)
+                    .strength(3.0F, 6.0F)
                     .sounds(BlockSoundGroup.METAL)));
 
     private static Block registerBlock(String name, Block block) {

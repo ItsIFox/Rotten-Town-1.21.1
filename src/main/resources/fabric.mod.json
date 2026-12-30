@@ -3,13 +3,13 @@
 	"id": "rotten_town",
 	"version": "${version}",
 	"name": "Rotten Town",
-	"description": "This is a mod!",
+	"description": "This Version Of The Mod Was Specifically Made For The LoperCraft Modpack!",
 	"authors": [
 		"Ayfery"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://https://github.com/ItsIFox/Rotten-Town-1.21.1"
+		"homepage": "https://modrinth.com/modpack/lopercraft",
+		"sources": "https://github.com/ItsIFox/Rotten-Town-1.21.1"
 	},
 	"license": "ARR",
 	"icon": "assets/rotten_town/icon.png",

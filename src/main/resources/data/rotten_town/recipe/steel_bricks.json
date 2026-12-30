@@ -3,7 +3,7 @@
   "category": "building",
   "key": {
     "#": {
-      "item": "rotten_town:steel_ingot"
+      "item": "rotten_town:steel_block"
     }
   },
   "pattern": [
@@ -11,7 +11,7 @@
     "##"
   ],
   "result": {
-    "count": 1,
+    "count": 8,
     "id": "rotten_town:steel_bricks"
   }
 }

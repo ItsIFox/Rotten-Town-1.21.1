@@ -1,7 +1,6 @@
 {
   "itemgroup.rotten_town_items_group": "Rotten Town",
 
-  "item.rotten_town.cloth": "Cloth",
   "item.rotten_town.kneecapper": "Kneecapper",
 
   "item.rotten_town.iron_shovel": "Iron Shovel",
@@ -13,6 +12,7 @@
   "item.rotten_town.crude_steel": "Crude Steel",
   "item.rotten_town.steel_ingot": "Steel Ingot",
   "block.rotten_town.steel_bricks": "Steel Bricks",
+  "block.rotten_town.gold_bricks": "Gold Bricks",
   "block.rotten_town.steel_block": "Block of Steel",
   "item.rotten_town.steel_shovel": "Steel Shovel",
   "item.rotten_town.steel_pickaxe": "Steel Pickaxe",

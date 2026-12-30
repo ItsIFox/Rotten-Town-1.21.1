@@ -12,8 +12,6 @@ import net.minecraft.util.Identifier;
 
 public class RottenItems {
 
-    public static final Item CLOTH = registerItems("cloth",
-            new Item(new Item.Settings()));
     public static final Item KNEECAPPER = registerItems("kneecapper",
             new BatItem(RottenToolMaterials.WOOD, new Item.Settings()
                     .attributeModifiers(BatItem.createAttributeModifiers(RottenToolMaterials.WOOD, 5,-2.4F))));
@@ -56,7 +54,7 @@ public class RottenItems {
                     .component(DataComponentTypes.UNBREAKABLE, new UnbreakableComponent(true))));
 
     public static final Item STARVED_SPAWN_EGG = registerItems("starved_spawn_egg",
-            new SpawnEggItem(RottenEntites.STARVED, 0x817171,0xCCCCCC, new Item.Settings()));
+            new SpawnEggItem(RottenEntites.STARVED, 0xFFFFFF,0xFFFFFF, new Item.Settings()));
 
 
     private static Item registerItems(String name, Item item) {
