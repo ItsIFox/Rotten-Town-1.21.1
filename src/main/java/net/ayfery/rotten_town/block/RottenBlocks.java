@@ -1,10 +1,12 @@
 package net.ayfery.rotten_town.block;
 
 import net.ayfery.rotten_town.RottenTown;
+import net.ayfery.rotten_town.block.custom.RottenSkullBlock;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
 import net.minecraft.block.MapColor;
 import net.minecraft.block.enums.NoteBlockInstrument;
+import net.minecraft.block.piston.PistonBehavior;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
 import net.minecraft.registry.Registries;
@@ -33,6 +35,11 @@ public class RottenBlocks {
                     .requiresTool()
                     .strength(3.0F, 6.0F)
                     .sounds(BlockSoundGroup.METAL)));
+
+    public static final Block STARVED_HEAD = registerBlock("starved_head",
+            new RottenSkullBlock(AbstractBlock.Settings.create()
+                    .strength(1.0F)
+                    .pistonBehavior(PistonBehavior.DESTROY)));
 
     private static Block registerBlock(String name, Block block) {
         registerBlockItem(name, block);

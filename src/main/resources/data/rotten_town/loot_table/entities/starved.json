@@ -51,11 +51,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:iron_ingot"
+          "name": "minecraft:beetroot"
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:carrot"
+          "name": "rotten_town:starved_head"
         },
         {
           "type": "minecraft:item",
