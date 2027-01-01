@@ -1,7 +1,7 @@
 package net.ayfery.rotten_town.item;
 
 import net.ayfery.rotten_town.RottenTown;
-import net.ayfery.rotten_town.entity.RottenEntites;
+import net.ayfery.rotten_town.entity.RottenEntities;
 import net.ayfery.rotten_town.item.custom.BatItem;
 import net.minecraft.component.DataComponentTypes;
 import net.minecraft.component.type.UnbreakableComponent;
@@ -54,7 +54,14 @@ public class RottenItems {
                     .component(DataComponentTypes.UNBREAKABLE, new UnbreakableComponent(true))));
 
     public static final Item STARVED_SPAWN_EGG = registerItems("starved_spawn_egg",
-            new SpawnEggItem(RottenEntites.STARVED, 0xFFFFFF,0xFFFFFF, new Item.Settings()));
+            new SpawnEggItem(RottenEntities.STARVED, 0xFFFFFF,0xFFFFFF, new Item.Settings()));
+
+    public static final Item DEER_SPAWN_EGG = registerItems("deer_spawn_egg",
+            new SpawnEggItem(RottenEntities.DEER, 0xFFFFFF,0xFFFFFF, new Item.Settings()));
+    public static final Item VENISON = registerItems("venison",
+            new Item(new Item.Settings().food(RottenFoodComponents.VENISON)));
+    public static final Item COOKED_VENISON = registerItems("cooked_venison",
+            new Item(new Item.Settings().food(RottenFoodComponents.COOKED_VENISON)));
 
 
     private static Item registerItems(String name, Item item) {

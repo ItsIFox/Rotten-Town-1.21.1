@@ -1,4 +1,4 @@
-package net.ayfery.rotten_town.entity.client;
+package net.ayfery.rotten_town.entity.client.starved;
 
 import net.ayfery.rotten_town.RottenTown;
 import net.ayfery.rotten_town.entity.custom.StarvedEntity;
@@ -11,7 +11,8 @@ import net.minecraft.util.Identifier;
 import net.minecraft.util.math.MathHelper;
 
 public class StarvedModel<T extends StarvedEntity> extends SinglePartEntityModel<T> {
-    public static final EntityModelLayer STARVED = new EntityModelLayer(Identifier.of(RottenTown.MOD_ID, "starved"), "main");
+    public static final EntityModelLayer STARVED =
+            new EntityModelLayer(Identifier.of(RottenTown.MOD_ID, "starved"), "main");
 
     private final ModelPart Starved;
     private final ModelPart Head;

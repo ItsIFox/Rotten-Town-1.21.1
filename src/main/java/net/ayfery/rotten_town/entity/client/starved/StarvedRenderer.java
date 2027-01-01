@@ -1,4 +1,4 @@
-package net.ayfery.rotten_town.entity.client;
+package net.ayfery.rotten_town.entity.client.starved;
 
 import net.ayfery.rotten_town.RottenTown;
 import net.ayfery.rotten_town.entity.custom.StarvedEntity;

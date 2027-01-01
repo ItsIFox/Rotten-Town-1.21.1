@@ -1,7 +1,8 @@
 package net.ayfery.rotten_town;
 
 import net.ayfery.rotten_town.block.RottenBlocks;
-import net.ayfery.rotten_town.entity.RottenEntites;
+import net.ayfery.rotten_town.entity.RottenEntities;
+import net.ayfery.rotten_town.entity.custom.DeerEntity;
 import net.ayfery.rotten_town.entity.custom.StarvedEntity;
 import net.ayfery.rotten_town.item.RottenItemsGroup;
 import net.ayfery.rotten_town.item.RottenItems;
@@ -27,10 +28,11 @@ public class 	RottenTown implements ModInitializer {
 		RottenItemsGroup.registerItemsGroup();
 		RottenItems.registerModItems();
 		RottenBlocks.registerRottenBlocks();
-		RottenEntites.registerModEntities();
+		RottenEntities.registerModEntities();
 		RottenWorldGeneration.generateRottenWorldGen();
 
-		FabricDefaultAttributeRegistry.register(RottenEntites.STARVED, StarvedEntity.createAttributes());
+		FabricDefaultAttributeRegistry.register(RottenEntities.STARVED, StarvedEntity.createAttributes());
+		FabricDefaultAttributeRegistry.register(RottenEntities.DEER, DeerEntity.createAttributes());
 		// This code runs as soon as Minecraft is in a mod-load-ready state.
 		// However, some things (like resources) may still be uninitialized.
 		// Proceed with mild caution.

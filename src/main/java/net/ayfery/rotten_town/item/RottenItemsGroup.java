@@ -36,6 +36,11 @@ public class RottenItemsGroup {
                         entries.add(RottenItems.STEEL_HOE);
 
                         entries.add(RottenItems.STARVED_SPAWN_EGG);
+                        entries.add(RottenBlocks.STARVED_HEAD);
+
+                        entries.add(RottenItems.DEER_SPAWN_EGG);
+                        entries.add(RottenItems.VENISON);
+                        entries.add(RottenItems.COOKED_VENISON);
 
                     }).build());
 

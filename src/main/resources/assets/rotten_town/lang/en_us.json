@@ -1,6 +1,4 @@
 {
-  "itemgroup.rotten_town_items_group": "Rotten Town",
-
   "item.rotten_town.kneecapper": "Kneecapper",
 
   "item.rotten_town.iron_shovel": "Iron Shovel",
@@ -19,7 +17,15 @@
   "item.rotten_town.steel_axe": "Steel Axe",
   "item.rotten_town.steel_hoe": "Steel Hoe",
 
+  "entity.rotten_town.starved": "Starved",
   "item.rotten_town.starved_spawn_egg": "Starved Spawn Egg",
   "block.rotten_town.starved_head": "Starved Head",
-  "entity.rotten_town.starved": "Starved"
+
+
+  "entity.rotten_town.deer": "Deer",
+  "item.rotten_town.deer_spawn_egg": "Deer Spawn Egg",
+  "item.rotten_town.venison": "Raw Venison",
+  "item.rotten_town.cooked_venison": "Cooked Venison",
+
+  "itemgroup.rotten_town_items_group": "Rotten Town"
 }
